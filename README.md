@@ -1,12 +1,17 @@
 # EMBERWAKE
 
+[Play in the browser](https://www.evolvetech.dev/play/emberwake/) | [![Smoke test status](https://github.com/anthony-firn/emberwake/actions/workflows/ci.yml/badge.svg)](https://github.com/anthony-firn/emberwake/actions/workflows/ci.yml)
+
 A playable 3D action-roguelike prototype made with **Godot 4** and **Blender**.
 Explore seeded rooms, fight guardians, gather soulfire, choose upgrades, heal at
-shrines, and push into an endless crypt. It runs as a native desktop window.
+shrines, and push into an endless crypt. It runs as a native desktop window, and
+a web export runs in the browser.
+
+![Emberwake title screen in the browser build](docs/browser-title.png)
 
 ## Status
 
-Emberwake is an early desktop prototype, not a finished or store-published
+Emberwake is an early prototype, not a finished or store-published
 game. The repository contains the game source, a headless smoke test, and the
 scripts used to create its original low-poly models. It has no required network
 service, account, ads, or paid dependency.
@@ -14,6 +19,11 @@ service, account, ads, or paid dependency.
 The game generates its room geometry, lighting, combat particles, and sound effects at runtime. Character and prop models are built in Blender from the reproducible script in `blender/`.
 
 ## Play
+
+To play without installing anything, open the
+[browser build](https://www.evolvetech.dev/play/emberwake/). It is a web export
+that differs from this source: its title screen lists its own controls, and the
+table below describes this source.
 
 Install Godot 4.7.2, then run `./run.sh` from this folder, or open
 `project.godot` in Godot and press F6. On the first editor launch, let Godot
