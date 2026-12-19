@@ -21,9 +21,11 @@ The game generates its room geometry, lighting, combat particles, and sound effe
 ## Play
 
 To play without installing anything, open the
-[browser build](https://www.evolvetech.dev/play/emberwake/). It is a web export
-that differs from this source: its title screen lists its own controls, and the
-table below describes this source.
+[browser build](https://www.evolvetech.dev/play/emberwake/). It was exported
+from a working copy with changes that are not in this repository yet (a hero
+selector, jump, guard and combo attacks), so its controls, listed on its title
+screen, differ from the table below. The table describes the source in this
+repository.
 
 Install Godot 4.7.2, then run `./run.sh` from this folder, or open
 `project.godot` in Godot and press F6. On the first editor launch, let Godot
